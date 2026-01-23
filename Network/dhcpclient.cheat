@@ -1,0 +1,10 @@
+%dhcpclient, dhclient, DHCP, network, IP address
+Source: https://github.com/wind010/navi-cheats
+; Tool: https://man7.org
+
+# Release the IP address assigned to a network interface (Linux)
+dhclient -r <interface>
+
+# Renew the IP address assigned to a network interface (Linux)
+dhclient <interface>
+

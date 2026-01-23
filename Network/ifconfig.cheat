@@ -1,0 +1,44 @@
+% ifconfig
+; Source: http://github.com/wind010/navi-cheats
+
+# Display all network interfaces and their configurations
+ifconfig -a
+
+# Enable a network interface
+ifconfig <interface_name> up
+
+# Disable a network interface
+ifconfig <interface_name> down
+
+# Assign an IP address to a network interface
+ifconfig <interface_name> <ip_address> netmask <netmask>
+
+# Set a broadcast address for a network interface
+ifconfig <interface_name> broadcast <broadcast_address>
+
+# Set a network interface to promiscuous mode
+ifconfig <interface_name> promisc
+
+# Display only active network interfaces
+ifconfig | grep 'inet '
+
+# Display the MAC address of a network interface
+ifconfig <interface_name> | grep 'ether'
+
+# Change the MAC address of a network interface (Linux)
+ifconfig <interface_name> hw ether <new_mac_address>
+
+# Flush all IP addresses assigned to a network interface
+ifconfig <interface_name>
+
+# Display the statistics of a network interface
+ifconfig <interface_name> stats
+
+# Set the MTU (Maximum Transmission Unit) for a network interface
+ifconfig <interface_name> mtu <mtu_size>
+
+# Add an alias IP address to a network interface
+ifconfig <interface_name>:<alias_number> <ip_address> netmask <netmask>
+
+# Remove an alias IP address from a network interface
+ifconfig <interface_name>:<alias_number> down

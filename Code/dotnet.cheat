@@ -1,0 +1,31 @@
+% dotnet, .NET CLI Cheat Sheet
+; Source: https://github.com/wind010/navi-cheats
+; Tool: https://github.com/dotnet/cli
+
+# Clear http cache
+dotnet nuget locals http-cache --clear
+
+# Clear global packages cache
+dotnet nuget locals global-packages --clear
+
+# Clear temporary cache
+dotnet nuget locals temp --clear
+
+# Clear all caches
+dotnet nuget locals all --clear
+
+
+# List all caches   
+dotnet nuget locals all --list
+
+# Restore dependencies
+dotnet restore <project|solution>
+
+# Build
+dotnet build <project|solution>
+
+# Test
+dotnet test <project|solution>
+
+# Publish
+dotnet publish <project|solution> --configuration <Debug|Release> --output <output_directory>   

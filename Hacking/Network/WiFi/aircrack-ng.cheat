@@ -1,0 +1,27 @@
+% aircrack, airodump-ng, aireplay-ng, airbase-ng, airdecap-ng Cheat Sheet
+; Source: https://github.com/wind010/navi-cheats 
+; Tool:  https://www.aircrack-ng.org/
+
+# Put wireless interface into monitor mode
+airmon-ng start <interface>
+
+# Stop monitor mode on wireless interface
+airmon-ng stop <interface>
+
+# Capture packets on specified channel and write to output file
+airodump-ng --channel <channel> --write <output_file> <interface>
+
+# Deauthenticate all clients from a target access point
+aireplay-ng --deauth <count> -a <AP_MAC> <interface>
+
+# Deauthenticate all clients from a target access point and ignore negative one error
+aireplay-ng --ignore-negative-one --deauth <count> -a <AP_MAC> <interface> 
+
+# Create a fake access point with specified SSID
+airbase-ng --essid <SSID> <interface>
+
+# Decrypt WEP/WPA capture file using specified key
+airdecap-ng -w <key> <capture_file>
+
+
+$ interface: iw dev | grep Interface | awk '{print $2}'

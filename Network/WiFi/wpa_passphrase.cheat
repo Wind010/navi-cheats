@@ -1,0 +1,13 @@
+% wpa_passphrase, generate WPA/WPA2 passphrase from SSID and plain text password
+; Source: https://github.com/wind010/navi-cheats
+; Tool: https://w1.fi/cgit/hostap/plain/wpa_supplicant, 
+
+# Generate WPA/WPA2 passphrase and append to wpa_supplicant configuration file
+sudo wpa_passphrase <SSID> <password> | sudo tee -a <path_to_wpa_supplicant_config>
+
+# Add control interface configuration to wpa_supplicant configuration file
+sudo sed -i '1i\
+ctrl_interface=/run/wpa_supplicant\
+ctrl_interface_group=0' <path_to_wpa_supplicant_config> 
+
+path_to_wpa_supplicant_config: echo "${PATH_TO_WPA_SUPPLICANT_CONFIG:-/etc/wpa_supplicant/wpa_supplicant.conf}";

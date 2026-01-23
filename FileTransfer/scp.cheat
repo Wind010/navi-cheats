@@ -1,0 +1,27 @@
+% scp, secure-copy-protocol, file-transfer
+; Source: https://github.com/wind010/navi-cheats 
+; Tool: https://www.gnu.org/software/wget/
+
+# Copy a file to a remote server
+scp -o StrictHostKeyChecking=accept-new <local_file_path> <target_user>@<target_ip>:<remote_file_path>
+
+# Copy a file from a remote server
+scp -o StrictHostKeyChecking=accept-new <target_user>@<target_ip>:<remote_file_path> <local_file_path>
+
+# Copy a file to a remote server with a specified port
+scp -o StrictHostKeyChecking=accept-new -P <port> <local_file_path> <target_user>@<target_ip>:<remote_file_path>
+
+# Copy a file from a remote server with a specified port
+scp -o StrictHostKeyChecking=accept-new -P <port> <target_user>@<target_ip>:<remote_file_path> <local_file_path>
+
+# Copy a file to a remote server with a specified identity file (SSH key)
+scp -o StrictHostKeyChecking=accept-new -i <sshkey> <local_file_path> <target_user>@<target_ip>:<remote_file_path>
+
+# Copy a file from a remote server with a specified identity file (SSH key)
+scp -o StrictHostKeyChecking=accept-new -i <sshkey> <target_user>@<target_ip>:<remote_file_path> <local_file_path>
+
+# Copy a file to a remote server with a specified port and identity file (SSH key)
+scp -o StrictHostKeyChecking=accept-new -i <sshkey> -P <port> <local_file_path> <target_user>@<target_ip>:<remote_file_path>
+
+# Copy a file from a remote server with a specified port and identity file (SSH key)
+scp -o StrictHostKeyChecking=accept-new -i <sshkey> -P <port> <target_user>@<target_ip>:<remote_file_path> <local_file_path>

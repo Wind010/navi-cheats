@@ -1,0 +1,23 @@
+% gcc, compile, code, c, c++
+; Source: https://github.com/wind010/navi-cheats
+; Tools: https://github.com/gcc-mirror/gcc, https://www.mingw-w64.org/
+
+
+# Compile a C source file into an executable
+gcc -static <c_source_file> -o <output_executable>
+
+# Compile a C source file into a shared library
+gcc -shared -fPIC <c_source_file> -o <output_executable>
+
+# Cross-compile a C source file for Windows (32-bit) on Windows
+x86_64-w64-mingw32-gcc -shared -fPIC -luser32 <c_source_file> -o <output_executable>.dll
+
+# Cross-compile a C source file for Windows (64-bit) on Windows
+x86_64-w64-mingw32-gcc -shared -fPIC -lws2_32 -o exploit.dll revshell.c 
+; sudo apt-get install gcc-mingw-w64
+; .xll extension for office attacks https://github.com/moohax/xllpoc
+
+
+
+$ c_source_file: echo "${C_SOURCE_FILE:-exploit.c}";
+$ output_executable: echo "${OUTPUT_EXECUTABLE:-exploit}";

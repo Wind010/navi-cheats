@@ -1,0 +1,13 @@
+% wpa_cli 
+; Source: https://github.com/wind010/navi-cheats
+
+# Show the status of the current WiFi connection on <interface> interface
+sudo wpa_cli -i <interface> status
+
+# Scan for available WiFi networks on <interface> interface
+sudo wpa_cli -i <interface> scan
+
+# List available WiFi networks on <interface> interface
+sudo wpa_cli -i <interface> scan_results
+
+$ interface: iw dev | grep Interface | awk '{print $2}'

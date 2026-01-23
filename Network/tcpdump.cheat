@@ -1,0 +1,38 @@
+% tcpdump, network packet analyzer, packet sniffer, packet capture
+; Source: https://github.com/wind010/navi-cheats
+; Tool: https://www.tcpdump.org/
+
+# Capture packets on a specific network interface and save to a file
+sudo tcpdump -i <interface> -w <output_file_pcap>
+
+# Read and analyze packets from a pcap file
+tcpdump -r <input_file_pcap>
+
+# Capture packets on a specific network interface with a filter expression
+sudo tcpdump -i <interface> '<filter_expression>'
+
+# Capture only a specific number of packets on a network interface
+sudo tcpdump -i <interface> -c <packet_count>
+
+# Display packets in a human-readable format with verbose output
+sudo tcpdump -i <interface> -vvv
+
+# Capture packets with a specific port number
+sudo tcpdump -i <interface> port <port_number>
+
+# Capture packets from a specific source IP address
+sudo tcpdump -i <interface> src <source_ip_address>
+
+# Capture packets to a specific destination IP address
+sudo tcpdump -i <interface> dst <destination_ip_address>
+
+# Capture packets with a specific protocol (e.g., TCP, UDP, ICMP)
+sudo tcpdump -i <interface> <protocol>
+
+# Capture packets and display them in ASCII format
+sudo tcpdump -i <interface> -A
+
+# Capture packets and display them in hexadecimal format
+sudo tcpdump -i <interface> -X
+
+$ interface: ip link show | grep '^[0-9]' | awk -F: '{print $2}' | tr -d ' '

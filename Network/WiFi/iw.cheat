@@ -1,0 +1,11 @@
+%iw 
+; Source: http://github.com/wind010/navi-cheats
+
+# Scan for available wireless networks
+iw dev <interface> scan
+; Make sure wireless interface is up before scanning:  sudo ifconfig wlan0 up.
+
+# Scan for available wireless networks and filter for SSID, signal strength, and frequency
+iw dev <interface> scan | grep -E "SSID|signal|freq"
+
+$ interface: iw dev | grep Interface | awk '{print $2}'
