@@ -1,0 +1,10 @@
+% rustscan
+; Source: https://github.com/wind010/navi-cheats 
+; Tool: https://github.com/bee-san/RustScan
+
+# Scan all TCP ports and run aggressive NMAP and output scan results to file.
+rustscan -a <target_ip> --ulimit 5000 --range 1-65535 -- -A -oA <machine_name>.txt
+
+# Scan all TCP ports and run aggressive NMAP and output scan results to file.  Outputs to terminal and clipboard.
+rustscan -a <target_ip> --ulimit 5000 --range 1-65535 -- -A -oA <machine_name>.txt | tee /dev/tty | xclip
+

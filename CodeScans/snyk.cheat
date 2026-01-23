@@ -1,0 +1,21 @@
+% snyk
+; Source: https://github.com/wind010/navi-cheats
+; Tool: https://github.com/snyk
+
+
+# Authenticate snyk CLI with your account
+snyk auth
+
+# Set the organization for snyk scans
+snyk config set org=<ORGANTIZATION_NAME>
+
+# Run Snyk on python project with specified python binary
+snyk test --file=requirements.txt --command="<PYTHON_BIN>"
+
+# Run Snyk on .NET project with specified solution file
+snyk test --file=<filename>.sln 
+
+# Run Snyk on all projects in the current directory
+snyk test --all-projects
+
+$ PYTHON_BIN: echo "${PYTHON_BIN:-python3}"

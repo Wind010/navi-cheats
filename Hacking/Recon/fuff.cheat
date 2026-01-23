@@ -1,0 +1,17 @@
+% ffuf, recon, fuzzing
+; Source: https://github.com/wind010/navi-cheats
+; Tool: https://github.com/ffuf/ffuf
+; Dependencies: https://github.com/danielmiessler/SecLists
+
+# Fuzz for content using a wordlist with auto-callibration
+ffuf -u http://<target_machine>/FUZZ -w '<content_wordlist>' -application
+
+# Fuzz for subdomains using a DNS wordlist with auto-calibration
+ffuf -w <dns_wordlist> -u http://<target_machine>/ -H 'Host: FUZZ.<target_machine>' -ac
+
+# Fuzz for content using a wordlist with fixed response words count
+ffuf -w <dns_wordlist> -u http://<target_machine>/ -H 'Host: FUZZ.<target_machine>' -fw <response_words_count>
+
+; --- --multi will allow selection of multiple wordlists, not relevant for ffuf.
+$ content_wordlist: ls ~/git/SecLists/Discovery/Web-Content/  --- --column 1
+$ dns_wordlist: ls ~/git/SecLists/Discovery/DNS/  --- --column 1

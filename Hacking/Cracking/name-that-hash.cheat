@@ -1,0 +1,29 @@
+% name-that-hash, nth, hash-detection, security
+; Source: https://github.com/wind010/navi-cheats 
+; Tool: https://github.com/bee-san/Name-That-Hash
+
+# Identify a single hash from text
+nth --text '<hash_text>'
+
+# Identify all hashes found within a file
+nth --file <hash_file>
+
+# Identify a hash and output in greppable (JSON) format
+nth --text '<hash_text>' --greppable
+
+# Identify a Base64 encoded hash
+nth --text '<hash_text>' --base64
+
+# Perform an extreme search for hashes within a long string
+nth --text '<string_with_hidden_hashes>' --extreme
+
+# Identify a hash in accessible mode (no ASCII art, screen-reader friendly)
+nth --text '<hash_text>' --accessible
+
+# Identify a hash and hide the banner/ASCII art
+nth --text '<hash_text>' --no-banner
+
+# Search for hashes and display only the most likely matches
+nth --text '<hash_text>' --most-likely
+
+$ hash_file: ls

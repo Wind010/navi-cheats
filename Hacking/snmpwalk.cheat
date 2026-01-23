@@ -1,0 +1,13 @@
+%snmpwalk
+
+# Retrieves a hierarchical tree of management information (MIB variables) from a network device at the specified IP address using SNMP version 2c and the common "public" community string
+snmpwalk -v2c -c public <target_ip>
+
+; snmpbulkwalk: Command that functions similarly to snmpwalk but uses the GETBULK feature of SNMPv2c/v3 to retrieve multiple objects in a single packet, significantly increasing speed. 
+
+; If you switch to SNMPv3 for better security, you will need:
+; -l <level>: Sets the security level: noAuthNoPriv, authNoPriv, or authPriv (for full encryption).
+; -u <user>: Specifies the security username.
+; -a & -A: Sets the authentication protocol (MD5/SHA) and password.
+; -x & -X: Sets the encryption protocol (AES/DES) and password. 
+

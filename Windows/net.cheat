@@ -1,0 +1,11 @@
+% net, Windows
+; Source: https;//github.com/wind010/navi-cheats
+# Display network configuration
+
+# Change user's password in a domain
+net user <target_username> '<NEW_PASSWORD>'' /<domain>
+
+# Change users's password with rpc
+net rpc password <target_username> '<NEW_PASSWORD>' -U "<domain>"/"<username>"%"<password>" -S "<domain>"
+
+$password: echo "${NEW_PASSWORD:-}";

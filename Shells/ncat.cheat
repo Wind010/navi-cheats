@@ -1,0 +1,7 @@
+% netcat, ncat, nc
+; Source: https://github.com/wind010/navi-cheats 
+
+# Listens on specified port for incoming remote connection
+ncat -lvnp <revshell_port>
+
+$ revshell_port: echo "${revshell_port:-1337}"

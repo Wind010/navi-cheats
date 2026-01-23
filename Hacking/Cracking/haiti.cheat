@@ -1,0 +1,30 @@
+% haiti, hash-detection, security
+; Source: https://github.com/wind010/navi-cheats 
+; Tool: https://github.com/noraj/haiti
+
+# Identify a hash and list possible algorithms
+haiti <hash>
+
+# Identify a hash and include algorithms using salt (extended list)
+haiti --extended <hash>
+
+# Identify a hash and show only Hashcat references
+haiti --hashcat-only <hash>
+
+# Identify a hash and show only John the Ripper (JtR) references
+haiti --john-only <hash>
+
+# Identify a hash and display in short format (no references)
+haiti --short <hash>
+
+# Identify a hash with colorized output disabled
+haiti --no-color <hash>
+
+# Display hash samples for a specific hash type
+haiti samples <hash_type_name>
+
+# Pipe a hash from another command into haiti
+echo <hash> | haiti -
+
+$ hash: 
+$ hash_type_name: haiti --short d41d8cd98f00b204e9800998ecf8427e --- --column 1

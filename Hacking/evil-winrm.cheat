@@ -1,0 +1,10 @@
+% evil-winrm, winrm, windows, smb, hacking
+; Source: https://github.com/wind010/navi-cheats
+; Tool:https://github.com/Hackplayers/evil-winrm
+
+# Connect to Windows machine via WinRM using evil-winrm
+evil-winrm -i <target_machine> -u <target_username> -p '<password>'
+
+# Connect to Windows machine via WinRM using evil-winrm with NTLM hash
+evil-winrm -i <target_machine> -u <target_username> -H '<ntlm_hash>'
+

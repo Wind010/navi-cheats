@@ -1,0 +1,19 @@
+% curl, http, https, web
+; Source: https://github.com/wind010/navi-cheats 
+; Tool: https://github.com/curl/curl
+
+
+# Make a GET request to a URL
+curl -X GET <url>
+
+# Follow redirects
+curl -L <url> 
+
+# Ignore SSL certificate validation and follow redirects
+curl -k -L <url>
+
+# Download a file with original filename
+curl -O <file_url>
+
+# Download a file with a specified filename
+curl -o <output_filename> <file_url>

@@ -1,0 +1,28 @@
+% john, john-the-ripper, jtr, password-cracking, cracking, hashes, security, hacking
+; Source: https://github.com/wind010/navi-cheats 
+; Tool: https://github.com/openwall/john
+
+
+# Crack a hash file using a wordlist (e.g., rockyou)
+john --wordlist=<wordlist> <hash_file>
+
+# Crack a hash file using a wordlist and mangling rules
+john --wordlist=<wordlist> --rules <hash_file>
+
+# Display cracked passwords from the pot file
+john --show <hash_file>
+
+# Crack a hash specifying a particular format
+john --format=<format> --wordlist=<wordlist> <hash_file>
+
+# Perform a mask attack (e.g., ?u?l?l?l?d?d for Uppercase + 3 Lowercase + 2 Digits)
+john --mask=<mask> <hash_file>
+
+# Use "Single Crack" mode (uses info from the hash file itself)
+john --single <hash_file>
+
+# List all supported hash formats
+john --list=formats
+
+$ wordlist: ls ~/home/git/SecLists/Passwords/ --- --column 1
+$ format: john --list=formats | tr ',' '\n' | sed 's/^[ \t]*//'

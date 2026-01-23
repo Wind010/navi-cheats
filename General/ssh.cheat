@@ -1,0 +1,11 @@
+% ssh
+
+# Login to a target_ip with a key
+ssh -o StrictHostKeyChecking=accept-new -i <sshkey> <target_target_user>@<target_ip>
+
+# Login to a target_ip with a port
+ssh -o StrictHostKeyChecking=accept-new -p <port> <target_user>@<target_ip>
+
+# Login to a target_ip with a key and port
+ssh -o StrictHostKeyChecking=accept-new -i <sshkey> -p <port> <target_user>@<target_ip>
+

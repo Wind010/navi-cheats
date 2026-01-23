@@ -1,0 +1,9 @@
+% penelope, nc, netcat, netcat
+; Source: https://github.com/wind010/navi-cheats 
+; Tool: https://github.com/brightio/penelope
+; Preferable over netcat
+
+# Listens on specified port for incoming remote connection
+penelope -p <revshell_port>
+
+$ revshell_port: echo "${revshell_port:-1337}"

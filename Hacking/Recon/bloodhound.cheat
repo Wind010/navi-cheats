@@ -1,0 +1,54 @@
+%bloodhound, active-directory, ad, ldap
+; Source: https://github.com/wind010/navi-cheats
+; Tool: https://github.com/SpecterOps/BloodHound
+; Dependencies: https://github.com/dirkjanm/BloodHound.py, https://github.com/SpecterOps/SharpHound
+
+% bloodhound, bhce, active-directory, security
+
+# --- Server Management (BloodHound CLI) ---
+
+# Install and perform first-time setup of BloodHound CE
+bloodhound-cli install
+
+# Start BloodHound CE services
+bloodhound-cli containers start
+
+# Stop all BloodHound CE services
+bloodhound-cli containers stop
+
+# Check status of running BloodHound services
+bloodhound-cli running
+
+# Fetch logs for the BloodHound API service
+bloodhound-cli logs bloodhound
+
+# Update BloodHound CE to the latest version
+bloodhound-cli update
+
+# Reset the admin password
+bloodhound-cli containers reset-admin-password
+
+# --- Data Collection (Python Ingestor) ---
+
+# Collect all data from a domain using credentials
+bloodhound-python -d <domain> -u <user> -p <password> -c All -ns <dc_ip>
+
+# Collect data using a Kerberos ticket (ccache file)
+bloodhound-python -d <domain> -k -no-pass -c All
+
+# Collect data with specific methods (e.g., DCOnly)
+bloodhound-python -d <domain> -u <user> -p <password> -c DCOnly
+
+# --- Data Collection (SharpHound Windows) ---
+
+# Run default collection on the current domain
+SharpHound.exe
+
+# Perform exhaustive collection and output to a specific zip
+SharpHound.exe --collectionmethods All --zipfilename <output_name>.zip
+
+# Stealthy collection: single-threaded with delay and jitter
+SharpHound.exe --collectionmethods All --stealth --throttle 2000 --jitter 10
+
+$ domain: echo "contoso.local"
+$ output_name: echo "BH_$(date +%Y%m%d)"

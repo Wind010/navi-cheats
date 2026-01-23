@@ -1,0 +1,16 @@
+% wordlists, password-lists, dictionaries, password-cracking
+; Source: https://github.com/wind010/navi-cheats
+; Dependencies: https://github.com/danielmiessler/SecLists
+
+# List all wordlists in /usr/share/wordlists
+ls /usr/share/wordlists/
+
+# Show password wordlists
+ls ~/home/git/SecLists/Passwords/
+
+# Show content discovery wordlists
+ls ~/home/git/SecLists/Discovery/DNS/
+
+# Show web content discovery wordlists
+ls ~/home/git/SecLists/Discovery/Web-Content/
+

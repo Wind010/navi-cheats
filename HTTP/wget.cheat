@@ -1,0 +1,7 @@
+% wget, web-download, http
+; Source: https://github.com/wind010/navi-cheats 
+; Tool: https://www.gnu.org/software/wget/
+
+# Download a file from a URL
+wget <file_url>
+

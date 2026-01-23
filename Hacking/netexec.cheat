@@ -1,0 +1,7 @@
+%netexec
+; Source: https://github.com/wind010/navi-cheats
+; Tool:
+
+# Authenticate with SMB using provided username and password against target IP
+nxc smb <target_ip> -u <username> -p <password>
+; Can verify username and password are correctly changed.

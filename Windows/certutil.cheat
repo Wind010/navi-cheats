@@ -1,0 +1,5 @@
+% certutil, cert, certificate, Windows
+; Source: https;//github.com/wind010/navi-cheats
+
+# Download a file from a URL and save it to a specified location
+certutil -urlcache -split -f <file_url> <output_path>

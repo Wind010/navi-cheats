@@ -1,0 +1,10 @@
+% sshpass
+; Source: https://github.com/wind010/navi-cheats
+; Tool: https://github.com/kevinburke/sshpass
+
+# Login to ssh with password and port
+sshpass -p <password> ssh -o StrictHostKeyChecking=accept-new -p <port> <target_user>@<target_ip>  
+
+# Login to ssh with password and port
+sshpass -p <password> ssh -o StrictHostKeyChecking=accept-new -p <port> <target_user>@<target_ip>  
+

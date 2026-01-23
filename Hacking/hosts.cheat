@@ -1,0 +1,17 @@
+% hosts, hostfile, /etc/hosts, dns
+; Source: https://github.com/wind010/navi-cheats 
+
+# Commonly used commands to edit /etc/hosts
+
+# Appends an IP and hostname entry to the system's hosts file using elevated privileges
+echo '<target_ip> <target_name>' | sudo tee -a /etc/hosts
+
+# Appends an IP and hostname entry to the system's hosts file using elevated privileges
+sudo -- sh -c -e "echo '<target_ip> <target_name>' >> /etc/hosts";
+
+# Removes the last line from the system's hosts file and appends a new IP and hostname entry using elevated privileges
+sudo sed -i '$ d' /etc/hosts;echo '<target_ip> <target_name>' | sudo tee -a /etc/hosts
+; Useful when ip for target changes.
+
+$ target_ip: echo "${target_ip}"
+$ target_name: echo "${target_name}"
