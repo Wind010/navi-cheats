@@ -1,4 +1,6 @@
 %snmpwalk
+; Source: https://github.com/wind010/navi-cheats
+; Tool: https://github.com/semgrep/semgrep
 
 # Retrieves a hierarchical tree of management information (MIB variables) from a network device at the specified IP address using SNMP version 2c and the common "public" community string
 snmpwalk -v2c -c public <target_ip>

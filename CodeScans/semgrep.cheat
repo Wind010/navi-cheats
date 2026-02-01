@@ -1,5 +1,5 @@
 % semgrep
-; From https://github.com/wind010/navi-cheats
+; Source: https://github.com/wind010/navi-cheats
 ; Tool: https://github.com/semgrep/semgrep
 
 # Review the source code of an application with semgrep, store output to semgrep.txt

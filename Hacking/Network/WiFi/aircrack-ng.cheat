@@ -23,5 +23,7 @@ airbase-ng --essid <SSID> <interface>
 # Decrypt WEP/WPA capture file using specified key
 airdecap-ng -w <key> <capture_file>
 
+# Clean a capture file and save to output file
+wpaclean <output_file> <input_file>
 
 $ interface: iw dev | grep Interface | awk '{print $2}'

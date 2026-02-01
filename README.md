@@ -20,5 +20,5 @@ ln -s "$(navi info cheats-path)" ~/git/navi-cheats
 
 Windows:
 ```powershell
-New-Item -ItemType SymbolicLink -Path "C:\git\navi-cheats" -Value $(navi info cheats-path)
+New-Item -ItemType SymbolicLink -Path $(navi info cheats-path)  -Value "C:\git\navi-cheats"
 ```

@@ -1,0 +1,156 @@
+% ip
+; Source: http://github.com/wind010/navi-cheats
+
+
+# Display all IP configuration information
+ip a
+
+# Display routing table
+ip r
+
+# Display and manipulate routing, devices, policy routing and tunnels
+ip route show
+
+# Display and manipulate IP addresses
+ip addr show
+
+# Add an IP address to a network interface
+ip addr add <ip_address>/<subnet_mask> dev <interface_name>
+
+# Remove an IP address from a network interface 
+ip addr del <ip_address>/<subnet_mask> dev <interface_name>
+
+# Display and manipulate network interfaces
+ip link show
+
+# Enable a network interface
+ip link set <interface_name> up
+
+# Disable a network interface
+ip link set <interface_name> down
+
+# Display and manipulate ARP table
+ip neigh show
+
+# Add a static ARP entry
+ip neigh add <ip_address> lladdr <mac_address> dev <interface_name>
+
+# Delete a static ARP entry
+ip neigh del <ip_address> dev <interface_name>
+
+# Display and manipulate routing table
+ip route show
+
+# Add a static route
+ip route add <destination_network>/<subnet_mask> via <gateway_ip> dev <interface_name>
+
+# Delete a static route
+ip route del <destination_network>/<subnet_mask> via <gateway_ip> dev <interface_name>
+
+# Display network statistics
+ip -s link
+
+# Flush all IP addresses assigned to a network interface
+ip addr flush dev <interface_name>
+
+# Change the MTU (Maximum Transmission Unit) for a network interface
+ip link set dev <interface_name> mtu <mtu_size>
+
+# Display IP tunnels
+ip tunnel show
+
+# Add a new IP tunnel
+ip tunnel add <tunnel_name> mode <tunnel_mode> remote <remote_ip> local <local_ip> dev <interface_name>
+
+# Delete an IP tunnel
+ip tunnel del <tunnel_name>
+
+# Display IP rules
+ip rule show
+
+# Add a new IP rule
+ip rule add from <source_ip>/<subnet_mask> table <table_number>
+
+# Delete an IP rule
+ip rule del from <source_ip>/<subnet_mask> table <table_number>
+
+# Display IP multipath routes
+ip route show multipath
+
+# Add a multipath route
+ip route add <destination_network>/<subnet_mask> nexthop via <gateway_ip1> dev <interface_name1> nexthop via <gateway_ip2> dev <interface_name2>
+
+# Delete a multipath route
+ip route del <destination_network>/<subnet_mask> nexthop via <gateway_ip1> dev <interface_name1> nexthop via <gateway_ip2> dev <interface_name2> 
+
+# Display network namespaces
+ip netns list
+
+# Create a new network namespace
+ip netns add <namespace_name>
+
+# Delete a network namespace
+ip netns del <namespace_name>
+
+# Execute a command in a network namespace
+ip netns exec <namespace_name> <command>
+
+# Move a network interface to a network namespace
+ip link set <interface_name> netns <namespace_name>
+
+# Display bandwidth usage on all interfaces
+ip -s link show
+
+# Monitor real-time bandwidth usage on a specific interface
+ip -s link show dev <interface_name> watch
+
+# Display IPsec policies
+ip xfrm policy show
+
+# Add an IPsec policy
+ip xfrm policy add src <source_ip> dst <destination_ip> dir <in|out|fwd> tmpl src <src_ip> dst <dst_ip> proto <protocol> mode <mode> spi <spi_value> reqid <reqid_value>    
+
+# Delete an IPsec policy
+ip xfrm policy del src <source_ip> dst <destination_ip> dir <in|out|fwd>
+
+# Display IPsec states
+ip xfrm state show
+
+# Add an IPsec state
+ip xfrm state add src <source_ip> dst <destination_ip> proto <protocol>
+
+# Delete an IPsec state
+ip xfrm state del src <source_ip> dst <destination_ip> proto <protocol>
+
+# Display network device statistics
+ip -s link show dev <interface_name>
+
+# Set a network interface to promiscuous mode
+ip link set <interface_name> promisc on
+
+# Disable promiscuous mode on a network interface
+ip link set <interface_name> promisc off
+
+# Display all network interfaces with their IP addresses in a concise format
+ip -br addr show
+
+# Display all routing tables
+ip route show table all
+
+# Display all multicast group memberships
+ip maddr show
+
+# Join a multicast group on a network interface
+ip maddr add <multicast_ip> dev <interface_name>
+
+# Leave a multicast group on a network interface
+ip maddr del <multicast_ip> dev <interface_name>
+
+# Display all network interfaces with their operational state
+ip link show | grep 'state'
+
+# Display all network interfaces with their MAC addresses
+ip link show | grep 'link/ether'
+
+# Display all network interfaces with their MTU sizes
+ip link show | grep 'mtu'

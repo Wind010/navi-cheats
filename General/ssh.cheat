@@ -1,4 +1,5 @@
 % ssh
+; Source: https://github.com/wind010/navi-cheats
 
 # Login to a target_ip with a key
 ssh -o StrictHostKeyChecking=accept-new -i <sshkey> <target_target_user>@<target_ip>
