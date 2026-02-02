@@ -44,7 +44,7 @@ git checkout main
 git rebase <remote_name>/main
 git fetch --unshallow origin
 git push -f origin main
- (Use - to switch to previous branch)
+
 # Merge upstream main into local/origin main (use if people clone your repository)
 git fetch <remote_name>
 git checkout main
@@ -68,7 +68,7 @@ git branch <new_branch_name>
 # Checkout to branch (Use - to switch to previous branch)
 git checkout <branch>
 
-# Switch to branch git@scm.starbucks.com:jtong/navi-cheats.git
+# Switch to branch  (Use - to switch to previous branch)
 git switch <branch>
 
 # Create new branch from current HEAD
